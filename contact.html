@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/webfontworld/gmarket/GmarketSans.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/contact.css">
+  <title>EARTHON | 참여신청</title>
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav-inner">
+      <a href="index.html" class="logo" aria-label="EARTHON 홈">EARTH<span>ON</span></a>
+
+      <div class="nav-panel">
+        <nav class="nav-menu" aria-label="주요 메뉴">
+          <a href="index.html" class="nav-link">홈</a>
+          <a href="about.html" class="nav-link">소개</a>
+          <a href="program.html" class="nav-link">프로그램</a>
+        </nav>
+        <a href="contact.html" class="nav-cta active">참여신청</a>
+      </div>
+
+      <button class="hamburger" type="button" aria-label="메뉴 열기">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="contact-hero">
+      <div class="contact-hero__inner">
+        <div class="contact-hero__content">
+          <p class="contact-hero__eyebrow">
+            <span></span>
+            <i class="fa-solid fa-paper-plane"></i>
+            JOIN US
+          </p>
+  
+          <h1>
+            30일의 여정,<br>
+            지금 시작하세요
+          </h1>
+  
+          <p class="contact-hero__desc">
+            참여 신청부터 문의까지. 궁금한 점은 아래 FAQ를 확인하거나 직접<br>
+            연락해주세요.
+          </p>
+        </div>
+      </div>
+    </section>
+    <section class="contact-section">
+      <div class="contact-inner">
+        <aside class="contact-card" data-aos="fade-right">
+          <p class="contact-eyebrow">
+            <span></span>
+            CONTACT
+          </p>
+    
+          <h2>
+            언제든지<br>
+            연락주세요
+          </h2>
+    
+          <p class="contact-desc">
+            평일 오전 9시부터 오후 6시까지 운영합니다. 빠른 문의는 이메일이 가장 효율적입니다.
+          </p>
+    
+          <ul class="contact-info">
+            <li>
+              <div class="contact-icon">
+                <i class="fa-solid fa-envelope"></i>
+              </div>
+              <div>
+                <strong>EMAIL</strong>
+                <p>hello@earthon.kr</p>
+              </div>
+            </li>
+    
+            <li>
+              <div class="contact-icon">
+                <i class="fa-solid fa-phone"></i>
+              </div>
+              <div>
+                <strong>PHONE</strong>
+                <p>02-1234-5678</p>
+              </div>
+            </li>
+    
+            <li>
+              <div class="contact-icon">
+                <i class="fa-solid fa-location-dot"></i>
+              </div>
+              <div>
+                <strong>ADDRESS</strong>
+                <p>
+                  서울특별시 성동구 왕십리로 83<br>
+                  헤이그라운드 서울숲점 4층
+                </p>
+              </div>
+            </li>
+    
+            <li>
+              <div class="contact-icon">
+                <i class="fa-regular fa-clock"></i>
+              </div>
+              <div>
+                <strong>HOURS</strong>
+                <p>
+                  평일 09:00 — 18:00<br>
+                  주말 및 공휴일 휴무
+                </p>
+              </div>
+            </li>
+          </ul>
+    
+          <div class="contact-follow">
+            <h3>FOLLOW US</h3>
+            <div class="contact-sns">
+              <a href="#none" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+              <a href="#none" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+              <a href="#none" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+              <a href="#none" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+            </div>
+          </div>
+        </aside>
+    
+        <div class="apply-area" data-aos="fade-left">
+          <div class="apply-form-wrap" id="applyFormWrap">
+            <div class="apply-head">
+              <h1>챌린지 참여 신청</h1>
+              <p>아래 정보를 입력하시면 웰컴 키트와 함께 안내 메일을 보내드립니다.</p>
+            </div>
+    
+            <form class="apply-form" id="applyForm">
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="userName">이름 <span>*</span></label>
+                  <input type="text" id="userName" placeholder="홍길동" required>
+                </div>
+    
+                <div class="form-field">
+                  <label for="userPhone">연락처 <span>*</span></label>
+                  <input type="tel" id="userPhone" placeholder="010-0000-0000" required>
+                </div>
+              </div>
+    
+              <div class="form-field">
+                <label for="userEmail">이메일 <span>*</span></label>
+                <input type="email" id="userEmail" placeholder="example@email.com" required>
+              </div>
+    
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="userRegion">거주 지역</label>
+                  <select id="userRegion">
+                    <option value="">지역 선택</option>
+                    <option>서울특별시</option>
+                    <option>경기도</option>
+                    <option>부산광역시</option>
+                    <option>인천광역시</option>
+                    <option>대구광역시</option>
+                    <option>광주광역시</option>
+                    <option>대전광역시</option>
+                    <option>울산광역시</option>
+                    <option>기타</option>
+                  </select>
+                </div>
+    
+                <div class="form-field">
+                  <label for="joinType">참여 유형</label>
+                  <select id="joinType">
+                    <option value="">유형 선택</option>
+                    <option>개인 참여</option>
+                    <option>팀 참여</option>
+                    <option>학교 / 동아리</option>
+                    <option>기업 / 단체</option>
+                  </select>
+                </div>
+              </div>
+    
+              <div class="form-field">
+                <label>관심 미션 카테고리 <em>중복 선택 가능</em></label>
+    
+                <div class="mission-options">
+                  <label class="mission-option">
+                    <input type="checkbox" name="mission" value="제로웨이스트">
+                    <span>
+                      <i class="fa-solid fa-recycle"></i>
+                      제로웨이스트
+                    </span>
+                  </label>
+    
+                  <label class="mission-option">
+                    <input type="checkbox" name="mission" value="에너지 절감">
+                    <span>
+                      <i class="fa-solid fa-bolt"></i>
+                      에너지 절감
+                    </span>
+                  </label>
+    
+                  <label class="mission-option">
+                    <input type="checkbox" name="mission" value="식습관 개선">
+                    <span>
+                      <i class="fa-solid fa-leaf"></i>
+                      식습관 개선
+                    </span>
+                  </label>
+    
+                  <label class="mission-option">
+                    <input type="checkbox" name="mission" value="친환경 교통">
+                    <span>
+                      <i class="fa-solid fa-bicycle"></i>
+                      친환경 교통
+                    </span>
+                  </label>
+                </div>
+              </div>
+    
+              <div class="form-field">
+                <label for="message">참여 동기 또는 문의사항</label>
+                <textarea id="message" placeholder="캠페인에 참여하게 된 계기나 궁금한 점을 자유롭게 적어주세요."></textarea>
+              </div>
+    
+              <label class="agree-check">
+                <input type="checkbox" id="agreePrivacy">
+                <span>
+                  개인정보 처리방침에 동의합니다. 수집된 정보는 캠페인 운영 목적으로만 사용되며, 목적 달성 후 즉시 파기됩니다.
+                </span>
+              </label>
+    
+              <p class="form-message" id="formMessage"></p>
+    
+              <button type="submit" class="apply-submit">
+                <i class="fa-solid fa-seedling"></i>
+                참여 신청하기
+              </button>
+            </form>
+          </div>
+    
+          <div class="apply-success" id="applySuccess">
+            <div class="success-icon">
+              <i class="fa-solid fa-check"></i>
+            </div>
+    
+            <h2>신청이 완료되었습니다!</h2>
+            <p>
+              입력하신 이메일로 안내 메일을 발송했습니다.<br>
+              웰컴 키트는 2-3일 내로 배송됩니다.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="faq-section">
+      <div class="faq-inner">
+        <div class="faq-left" data-aos="fade-right">
+          <p class="faq-eyebrow">
+            <span></span>
+            FAQ
+          </p>
+    
+          <h2>
+            자주 묻는<br>
+            질문들
+          </h2>
+    
+          <p>
+            찾으시는 답변이 없다면 이메일이나 전화로 직접 문의해주세요.
+          </p>
+    
+          <a href="mailto:hello@earthon.kr" class="faq-btn">
+            <i class="fa-solid fa-envelope"></i>
+            문의하기
+          </a>
+        </div>
+    
+        <div class="faq-list" data-aos="fade-left">
+          <div class="faq-item">
+            <button type="button" class="faq-question">
+              <span>참여 비용이 있나요?</span>
+              <i class="fa-solid fa-plus"></i>
+            </button>
+            <div class="faq-answer">
+              <p>
+                EARTHON 챌린지 참여는 완전 무료입니다. 웰컴 키트 배송 역시 무료로 제공됩니다.
+                다만 기업·단체 맞춤 프로그램의 경우 별도 협의가 필요할 수 있습니다.
+              </p>
+            </div>
+          </div>
+    
+          <div class="faq-item">
+            <button type="button" class="faq-question">
+              <span>챌린지 중간에 포기해도 되나요?</span>
+              <i class="fa-solid fa-plus"></i>
+            </button>
+            <div class="faq-answer">
+              <p>
+                언제든 자유롭게 중단하실 수 있습니다. 다만 에코 인증 배지와 수료증은
+                30일 완주 후에만 발급됩니다. 완주 실패 후 다음 회차에 다시 도전하는 것도 가능합니다.
+              </p>
+            </div>
+          </div>
+    
+          <div class="faq-item">
+            <button type="button" class="faq-question">
+              <span>미션 인증은 어떻게 하나요?</span>
+              <i class="fa-solid fa-plus"></i>
+            </button>
+            <div class="faq-answer">
+              <p>
+                EARTHON 공식 인스타그램 또는 오픈카카오톡 채널에 사진과 함께
+                #어스온챌린지 해시태그를 달아 게시하시면 됩니다.
+                게시물은 공개로 설정해야 인증이 확인됩니다.
+              </p>
+            </div>
+          </div>
+    
+          <div class="faq-item">
+            <button type="button" class="faq-question">
+              <span>웰컴 키트는 언제 받을 수 있나요?</span>
+              <i class="fa-solid fa-plus"></i>
+            </button>
+            <div class="faq-answer">
+              <p>
+                신청 완료 후 영업일 기준 2~3일 내에 발송되며, 발송 후 1~2일 내에 수령하실 수 있습니다.
+                제주도 및 도서 지역은 추가 시일이 소요될 수 있습니다.
+              </p>
+            </div>
+          </div>
+    
+          <div class="faq-item">
+            <button type="button" class="faq-question">
+              <span>가족이나 직장 동료와 함께 신청할 수 있나요?</span>
+              <i class="fa-solid fa-plus"></i>
+            </button>
+            <div class="faq-answer">
+              <p>
+                물론입니다. 가족·팀 참여를 적극 권장합니다.
+                각자 개별 신청 후 커뮤니티에서 그룹을 만들 수 있습니다.
+                5인 이상 단체 신청의 경우 전용 팀 채널을 별도로 개설해드립니다.
+              </p>
+            </div>
+          </div>
+    
+          <div class="faq-item">
+            <button type="button" class="faq-question">
+              <span>에코 인증 배지는 어떻게 받나요?</span>
+              <i class="fa-solid fa-plus"></i>
+            </button>
+            <div class="faq-answer">
+              <p>
+                30일 완주 인증 후 신청 이메일로 디지털 배지 파일(PNG, SVG)과 수료증 PDF가 발송됩니다.
+                SNS 프로필이나 이메일 서명 등에 자유롭게 활용하실 수 있습니다.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="community-section">
+      <div class="community-inner">
+        <div class="community-head" data-aos="fade-up">
+          <p class="community-eyebrow">
+            <span></span>
+            COMMUNITY
+          </p>
+    
+          <h2>소셜 채널에서도 만나요</h2>
+        </div>
+    
+        <div class="community-grid">
+          <a href="#none" class="community-card" data-aos="fade-up" data-aos-delay="100">
+            <i class="fa-brands fa-instagram instagram"></i>
+            <h3>Instagram</h3>
+            <p>
+              미션 인증 사진과 환경 팁을 공유합니다
+            </p>
+            <strong>@earthon_kr</strong>
+          </a>
+    
+          <a href="#none" class="community-card" data-aos="fade-up" data-aos-delay="180">
+            <i class="fa-brands fa-youtube youtube"></i>
+            <h3>YouTube</h3>
+            <p>
+              챌린지 가이드 영상과 환경 다큐를 제공합니다
+            </p>
+            <strong>EARTHON 공식</strong>
+          </a>
+    
+          <a href="#none" class="community-card" data-aos="fade-up" data-aos-delay="260">
+            <i class="fa-brands fa-facebook-f facebook"></i>
+            <h3>Facebook</h3>
+            <p>
+              커뮤니티 그룹에서 참여자들과 소통하세요
+            </p>
+            <strong>EARTHON Community</strong>
+          </a>
+    
+          <a href="#none" class="community-card" data-aos="fade-up" data-aos-delay="340">
+            <i class="fa-brands fa-x-twitter twitter"></i>
+            <h3>Twitter / X</h3>
+            <p>
+              환경 뉴스와 캠페인 소식을 실시간으로 전합니다
+            </p>
+            <strong>@earthon_kr</strong>
+          </a>
+        </div>
+      </div>
+    </section>
+    <section class="location-section">
+      <div class="location-map" data-aos="fade-right">
+        <iframe
+          src="https://www.google.com/maps?q=서울특별시%20성동구%20왕십리로%2083%20헤이그라운드%20서울숲점&output=embed"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="EARTHON 위치 지도">
+        </iframe>
+      </div>
+    
+      <aside class="location-card" data-aos="fade-left">
+        <p class="location-eyebrow">
+          <span></span>
+          LOCATION
+        </p>
+    
+        <h2>오시는 길</h2>
+    
+        <ul class="location-list">
+          <li>
+            <i class="fa-solid fa-location-dot"></i>
+            <div>
+              <strong>주소</strong>
+              <p>
+                서울특별시 성동구 왕십리로 83<br>
+                헤이그라운드 서울숲점 4층
+              </p>
+            </div>
+          </li>
+    
+          <li>
+            <i class="fa-solid fa-train-subway"></i>
+            <div>
+              <strong>지하철</strong>
+              <p>
+                2호선 뚝섬역 1번 출구<br>
+                도보 5분
+              </p>
+            </div>
+          </li>
+    
+          <li>
+            <i class="fa-solid fa-bus"></i>
+            <div>
+              <strong>버스</strong>
+              <p>
+                성수고 정류장 하차<br>
+                도보 3분
+              </p>
+            </div>
+          </li>
+    
+          <li>
+            <i class="fa-solid fa-square-parking"></i>
+            <div>
+              <strong>주차</strong>
+              <p>
+                건물 내 주차 가능 &#40;2시간 무료&#41;<br>
+                친환경 교통 이용 권장
+              </p>
+            </div>
+          </li>
+        </ul>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="index.html" class="footer-logo">EARTH<span>ON</span></a>
+          <p class="footer-desc">
+            지구를 위한 30일 챌린지.<br>
+            작은 실천이 지구의 내일을 바꿉니다.<br>
+            지금 당신의 변화를 시작하세요.
+          </p>
+          <div class="footer-sns" aria-label="소셜 미디어">
+            <a href="#none" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#none" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+            <a href="#none" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#none" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h3>캠페인</h3>
+          <ul>
+            <li><a href="about.html">소개</a></li>
+            <li><a href="program.html">프로그램</a></li>
+            <li><a href="contact.html">참여 후기</a></li>
+            <li><a href="contact.html">보도자료</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>정보</h3>
+          <ul>
+            <li><a href="#none">개인정보처리방침</a></li>
+            <li><a href="#none">이용약관</a></li>
+            <li><a href="contact.html">FAQ</a></li>
+            <li><a href="contact.html">문의하기</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>연락처</h3>
+          <p>hello@earthon.kr</p>
+          <p>02-1234-5678</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-copy">© 2025 EARTHON Campaign. All rights reserved.</p>
+        <p class="footer-slogan">지구를 위한 작은 실천 <i class="fa-solid fa-leaf"></i></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/contact.js"></script>
+</body>
+</html>

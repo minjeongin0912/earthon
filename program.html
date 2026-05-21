@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/webfontworld/gmarket/GmarketSans.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Swiper/11.0.5/swiper-bundle.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/program.css">
+  <title>EARTHON | 프로그램</title>
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav-inner">
+      <a href="index.html" class="logo" aria-label="EARTHON 홈">EARTH<span>ON</span></a>
+
+      <div class="nav-panel">
+        <nav class="nav-menu" aria-label="주요 메뉴">
+          <a href="index.html" class="nav-link">홈</a>
+          <a href="about.html" class="nav-link">소개</a>
+          <a href="program.html" class="nav-link active">프로그램</a>
+        </nav>
+        <a href="contact.html" class="nav-cta">참여신청</a>
+      </div>
+
+      <button class="hamburger" type="button" aria-label="메뉴 열기">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="program-hero">
+      <div class="program-hero__inner">
+        <div class="program-hero__content">
+          <p class="program-hero__eyebrow">
+            <span></span>
+            <i class="fa-solid fa-calendar-days"></i>
+            PROGRAMS
+          </p>
+    
+          <h1>
+            30일을 채우는<br>
+            다양한 미션들
+          </h1>
+    
+          <p class="program-hero__desc">
+            제로웨이스트, 에너지 절감, 식습관 개선까지. 카테고리별로 원하는<br>
+            미션을 골라 실천하세요.
+          </p>
+        </div>
+      </div>
+    </section>
+    <section class="program-category">
+      <div class="program-category__inner">
+        <div class="program-category__head" data-aos="fade-up">
+          <p class="program-category__eyebrow">
+            <span></span>
+            MISSION CATEGORIES
+          </p>
+    
+          <h2>카테고리별 미션</h2>
+        </div>
+    
+        <div class="program-filter" data-aos="fade-up" data-aos-delay="100">
+          <button type="button" class="active" data-filter="all">전체</button>
+          <button type="button" data-filter="zero">제로웨이스트</button>
+          <button type="button" data-filter="energy">에너지 절감</button>
+          <button type="button" data-filter="food">식습관</button>
+          <button type="button" data-filter="traffic">교통</button>
+        </div>
+    
+        <div class="mission-grid">
+          <article class="mission-card" data-category="zero" data-aos="fade-up" data-aos-delay="120">
+            <div class="mission-card__img">
+              <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=700&q=80" alt="바다 물결">
+            </div>
+    
+            <div class="mission-card__body">
+              <div class="mission-card__badges">
+                <span class="mission-card__type">제로웨이스트</span>
+                <span class="mission-card__level">초급</span>
+              </div>
+    
+              <h3>에코백 30일 챌린지</h3>
+              <p>비닐봉지 대신 에코백을 사용하는 미션입니다. 매일 장을 볼 때마다 사진을 찍어 인증하세요.</p>
+    
+              <div class="mission-card__meta">
+                <span><i class="fa-regular fa-clock"></i> 30일</span>
+                <span><i class="fa-solid fa-users"></i> 8,420명 참여</span>
+              </div>
+            </div>
+          </article>
+    
+          <article class="mission-card" data-category="energy" data-aos="fade-up" data-aos-delay="180">
+            <div class="mission-card__img">
+              <img src="https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=crop&w=700&q=80" alt="하늘과 건물">
+            </div>
+    
+            <div class="mission-card__body">
+              <div class="mission-card__badges">
+                <span class="mission-card__type">에너지 절감</span>
+                <span class="mission-card__level">초급</span>
+              </div>
+    
+              <h3>대기전력 차단 챌린지</h3>
+              <p>사용하지 않는 전기제품의 플러그를 뽑거나 멀티탭 스위치를 끄는 습관을 만들어보세요.</p>
+    
+              <div class="mission-card__meta">
+                <span><i class="fa-regular fa-clock"></i> 30일</span>
+                <span><i class="fa-solid fa-users"></i> 6,110명 참여</span>
+              </div>
+            </div>
+          </article>
+    
+          <article class="mission-card" data-category="food" data-aos="fade-up" data-aos-delay="240">
+            <div class="mission-card__img">
+              <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=700&q=80" alt="숲과 강">
+            </div>
+    
+            <div class="mission-card__body">
+              <div class="mission-card__badges">
+                <span class="mission-card__type">식습관</span>
+                <span class="mission-card__level">중급</span>
+              </div>
+    
+              <h3>주 3회 채식 식단 챌린지</h3>
+              <p>일주일에 3번 식사에서 식물성 식사를 선택하는 미션입니다. 레시피 카드를 함께 제공합니다.</p>
+    
+              <div class="mission-card__meta">
+                <span><i class="fa-regular fa-clock"></i> 30일</span>
+                <span><i class="fa-solid fa-users"></i> 5,340명 참여</span>
+              </div>
+            </div>
+          </article>
+    
+          <article class="mission-card" data-category="traffic" data-aos="fade-up" data-aos-delay="120">
+            <div class="mission-card__img">
+              <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=700&q=80" alt="물 위의 사람">
+            </div>
+    
+            <div class="mission-card__body">
+              <div class="mission-card__badges">
+                <span class="mission-card__type">교통</span>
+                <span class="mission-card__level">초급</span>
+              </div>
+    
+              <h3>자가용 대신 대중교통</h3>
+              <p>자동차 대신 지하철·버스·자전거를 이용한 날에 인증하는 미션입니다.</p>
+    
+              <div class="mission-card__meta">
+                <span><i class="fa-regular fa-clock"></i> 30일</span>
+                <span><i class="fa-solid fa-users"></i> 7,820명 참여</span>
+              </div>
+            </div>
+          </article>
+    
+          <article class="mission-card" data-category="zero" data-aos="fade-up" data-aos-delay="180">
+            <div class="mission-card__img">
+              <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=80" alt="밤의 건물">
+            </div>
+    
+            <div class="mission-card__body">
+              <div class="mission-card__badges">
+                <span class="mission-card__type">제로웨이스트</span>
+                <span class="mission-card__level">초급</span>
+              </div>
+    
+              <h3>올바른 분리수거 마스터</h3>
+              <p>플라스틱, 종이, 유리, 금속 각각의 올바른 분리 방법을 배우고 실천합니다.</p>
+    
+              <div class="mission-card__meta">
+                <span><i class="fa-regular fa-clock"></i> 30일</span>
+                <span><i class="fa-solid fa-users"></i> 9,000명 참여</span>
+              </div>
+            </div>
+          </article>
+    
+          <article class="mission-card" data-category="energy" data-aos="fade-up" data-aos-delay="240">
+            <div class="mission-card__img">
+              <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=700&q=80" alt="산과 바다">
+            </div>
+    
+            <div class="mission-card__body">
+              <div class="mission-card__badges">
+                <span class="mission-card__type">에너지 절감</span>
+                <span class="mission-card__level">중급</span>
+              </div>
+    
+              <h3>샤워 5분 줄이기 챌린지</h3>
+              <p>샤워 시간을 5분 단축하며 하루 약 50L의 물을 절약할 수 있습니다.</p>
+    
+              <div class="mission-card__meta">
+                <span><i class="fa-regular fa-clock"></i> 30일</span>
+                <span><i class="fa-solid fa-users"></i> 4,680명 참여</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="program-special">
+      <div class="program-special__inner">
+        <div class="program-special__head" data-aos="fade-up">
+          <div>
+            <p class="program-special__eyebrow">
+              <span></span>
+              SPECIAL
+            </p>
+            <h2>이달의 추천 미션</h2>
+          </div>
+    
+          <div class="program-special__arrows">
+            <button type="button" class="special-prev" aria-label="이전 슬라이드">
+              <i class="fa-solid fa-arrow-left"></i>
+            </button>
+            <button type="button" class="special-next" aria-label="다음 슬라이드">
+              <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+    
+        <div class="swiper special-swiper" data-aos="fade-up" data-aos-delay="120">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide">
+              <article class="special-card">
+                <div class="special-card__image">
+                  <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=80" alt="나무 입양하기">
+                </div>
+    
+                <div class="special-card__body">
+                  <div class="special-card__badges">
+                    <span>5월 추천</span>
+                    <span>인기 급상승</span>
+                  </div>
+    
+                  <h3>나무 1그루 입양하기</h3>
+                  <p>
+                    지역 숲 가꾸기 캠페인과 연계해 실제 나무를 입양하고 30일 동안
+                    성장 일지를 작성합니다.
+                  </p>
+    
+                  <div class="special-card__bottom">
+                    <span>
+                      <i class="fa-regular fa-calendar"></i>
+                      2025년 5월 1일 ~ 5월 31일
+                    </span>
+    
+                    <a href="contact.html">
+                      신청하기
+                      <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+    
+            <div class="swiper-slide">
+              <article class="special-card">
+                <div class="special-card__image">
+                  <img src="https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&w=1200&q=80" alt="제철 식재료">
+                </div>
+    
+                <div class="special-card__body">
+                  <div class="special-card__badges">
+                    <span>식습관</span>
+                    <span>신규</span>
+                  </div>
+    
+                  <h3>제철 식재료만 구매하기</h3>
+                  <p>
+                    수입·냉동 식품 대신 국산 제철 식재료를 구매해 운송 탄소를 줄이는
+                    미션입니다.
+                  </p>
+    
+                  <div class="special-card__bottom">
+                    <span>
+                      <i class="fa-regular fa-calendar"></i>
+                      2025년 5월 1일 ~ 5월 31일
+                    </span>
+    
+                    <a href="contact.html">
+                      신청하기
+                      <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+    
+            <div class="swiper-slide">
+              <article class="special-card">
+                <div class="special-card__image">
+                  <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=80" alt="자전거 출퇴근">
+                </div>
+    
+                <div class="special-card__body">
+                  <div class="special-card__badges">
+                    <span>교통</span>
+                    <span>도전!</span>
+                  </div>
+    
+                  <h3>자전거 출퇴근 30일</h3>
+                  <p>
+                    자동차나 대중교통 대신 자전거로 출퇴근하거나 이동하는 30일
+                    챌린지입니다.
+                  </p>
+    
+                  <div class="special-card__bottom">
+                    <span>
+                      <i class="fa-regular fa-calendar"></i>
+                      상시 진행
+                    </span>
+    
+                    <a href="contact.html">
+                      신청하기
+                      <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+    
+            <div class="swiper-slide">
+              <article class="special-card">
+                <div class="special-card__image">
+                  <img src="https://images.unsplash.com/photo-1523362628745-0c100150b504?auto=format&fit=crop&w=1200&q=80" alt="텀블러 챌린지">
+                </div>
+    
+                <div class="special-card__body">
+                  <div class="special-card__badges">
+                    <span>제로웨이스트</span>
+                    <span>인기</span>
+                  </div>
+    
+                  <h3>텀블러 365 챌린지</h3>
+                  <p>
+                    카페 방문 시 항상 텀블러를 지참하는 미션입니다. 일회용컵 연간
+                    약 365개를 줄일 수 있습니다.
+                  </p>
+    
+                  <div class="special-card__bottom">
+                    <span>
+                      <i class="fa-regular fa-calendar"></i>
+                      상시 진행
+                    </span>
+    
+                    <a href="contact.html">
+                      신청하기
+                      <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="program-schedule">
+      <div class="program-schedule__inner">
+        <div class="program-schedule__head">
+          <p class="program-schedule__eyebrow">
+            <span></span>
+            SCHEDULE
+          </p>
+    
+          <h2>2025 오프라인 일정</h2>
+          <p>전국 각지에서 열리는 오프라인 이벤트와 모임에 참여하세요.</p>
+        </div>
+    
+        <div class="schedule-list">
+          <article class="schedule-item">
+            <div class="schedule-date">
+              <span>MAY</span>
+              <strong>17</strong>
+              <em>토요일</em>
+            </div>
+    
+            <div class="schedule-content">
+              <h3>서울 한강공원 플로깅 이벤트</h3>
+              <p>여의도 한강공원에서 달리며 쓰레기를 줍는 플로깅 행사입니다. 선착순 100명.</p>
+              <div class="schedule-tags">
+                <span>서울</span>
+                <span>야외활동</span>
+              </div>
+            </div>
+    
+            <a href="contact.html" class="schedule-link">
+              신청하기
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </article>
+    
+          <article class="schedule-item">
+            <div class="schedule-date">
+              <span>MAY</span>
+              <strong>24</strong>
+              <em>토요일</em>
+            </div>
+    
+            <div class="schedule-content">
+              <h3>부산 해운대 비치코밍 행사</h3>
+              <p>해운대 해변에서 해양 쓰레기를 수거하고 업사이클링 워크숍에 참여합니다.</p>
+              <div class="schedule-tags">
+                <span>부산</span>
+                <span>워크숍</span>
+              </div>
+            </div>
+    
+            <a href="contact.html" class="schedule-link">
+              신청하기
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </article>
+    
+          <article class="schedule-item">
+            <div class="schedule-date">
+              <span>JUN</span>
+              <strong>05</strong>
+              <em>목요일</em>
+            </div>
+    
+            <div class="schedule-content">
+              <h3>세계 환경의 날 기념 강연</h3>
+              <p>환경부 장관 및 기후 전문가들이 참여하는 세계 환경의 날 기념 특별 강연입니다.</p>
+              <div class="schedule-tags">
+                <span>서울</span>
+                <span class="orange">특별행사</span>
+              </div>
+            </div>
+    
+            <a href="contact.html" class="schedule-link">
+              신청하기
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </article>
+    
+          <article class="schedule-item">
+            <div class="schedule-date">
+              <span>JUN</span>
+              <strong>21</strong>
+              <em>토요일</em>
+            </div>
+    
+            <div class="schedule-content">
+              <h3>대구 달성습지 생태 탐방</h3>
+              <p>달성습지 일대 생태계를 탐방하고 도시 녹지의 중요성을 배우는 프로그램입니다.</p>
+              <div class="schedule-tags">
+                <span>대구</span>
+                <span>생태체험</span>
+              </div>
+            </div>
+    
+            <a href="contact.html" class="schedule-link">
+              신청하기
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </article>
+    
+          <article class="schedule-item">
+            <div class="schedule-date">
+              <span>JUL</span>
+              <strong>12</strong>
+              <em>토요일</em>
+            </div>
+    
+            <div class="schedule-content">
+              <h3>전국 동시 30일 챌린지 스타트</h3>
+              <p>여름 시즌 전국 동시 챌린지 개시일입니다. 온오프라인 동시 킥오프 이벤트가 진행됩니다.</p>
+              <div class="schedule-tags">
+                <span class="orange">전국</span>
+                <span>챌린지 시작</span>
+              </div>
+            </div>
+    
+            <a href="contact.html" class="schedule-link">
+              신청하기
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="program-join">
+      <div class="program-join__inner">
+        <div class="program-join__head" data-aos="fade-up">
+          <p class="program-join__eyebrow">
+            <span></span>
+            HOW TO JOIN
+          </p>
+    
+          <h2>참여 방법</h2>
+          <p>단 4단계로 지구를 위한 30일을 시작할 수 있습니다.</p>
+        </div>
+    
+        <div class="join-steps">
+          <article class="join-step" data-aos="fade-up" data-aos-delay="100">
+            <button type="button" class="join-step__number">01</button>
+            <h3>신청서 작성</h3>
+            <p>
+              아래 신청 폼에 기본 정보를 입력하고<br>
+              관심 미션 카테고리를 선택하세요.
+            </p>
+          </article>
+    
+          <article class="join-step" data-aos="fade-up" data-aos-delay="180">
+            <button type="button" class="join-step__number">02</button>
+            <h3>웰컴 키트 수령</h3>
+            <p>
+              신청 완료 후 가이드북과 미션 카드가<br>
+              담긴 웰컴 키트를 발송해드립니다.
+            </p>
+          </article>
+    
+          <article class="join-step" data-aos="fade-up" data-aos-delay="260">
+            <button type="button" class="join-step__number">03</button>
+            <h3>30일 미션 수행</h3>
+            <p>
+              매일 미션을 수행하고 사진 또는 텍스트로<br>
+              인증하세요. 커뮤니티에 공유하면 더욱 좋습니다.
+            </p>
+          </article>
+    
+          <article class="join-step" data-aos="fade-up" data-aos-delay="340">
+            <button type="button" class="join-step__number">04</button>
+            <h3>에코 인증 배지 발급</h3>
+            <p>
+              30일 완주 시 공식 에코 인증 배지와<br>
+              수료증을 발급해드립니다.
+            </p>
+          </article>
+        </div>
+    
+        <div class="program-join__btn-wrap" data-aos="fade-up" data-aos-delay="420">
+          <a href="contact.html" class="program-join__btn">
+            <i class="fa-solid fa-seedling"></i>
+            지금 신청하기
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="index.html" class="footer-logo">EARTH<span>ON</span></a>
+          <p class="footer-desc">
+            지구를 위한 30일 챌린지.<br>
+            작은 실천이 지구의 내일을 바꿉니다.<br>
+            지금 당신의 변화를 시작하세요.
+          </p>
+          <div class="footer-sns" aria-label="소셜 미디어">
+            <a href="#none" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#none" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+            <a href="#none" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#none" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h3>캠페인</h3>
+          <ul>
+            <li><a href="about.html">소개</a></li>
+            <li><a href="program.html">프로그램</a></li>
+            <li><a href="contact.html">참여 후기</a></li>
+            <li><a href="contact.html">보도자료</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>정보</h3>
+          <ul>
+            <li><a href="#none">개인정보처리방침</a></li>
+            <li><a href="#none">이용약관</a></li>
+            <li><a href="contact.html">FAQ</a></li>
+            <li><a href="contact.html">문의하기</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>연락처</h3>
+          <p>hello@earthon.kr</p>
+          <p>02-1234-5678</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-copy">© 2025 EARTHON Campaign. All rights reserved.</p>
+        <p class="footer-slogan">지구를 위한 작은 실천 <i class="fa-solid fa-leaf"></i></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/Swiper/11.0.5/swiper-bundle.min.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/program.js"></script>
+</body>
+</html>
